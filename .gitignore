@@ -1,4 +1,5 @@
 .env
 .vscode/
+cmd/
 *.exe
 *.dll

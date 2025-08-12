@@ -1,6 +1,6 @@
 # go-audio-denoise
 
-A Go library for noise reduction in audio recordings.
+A Go library for noise reduction in audio recordings. It works with 16bit PCM input. Mono and stereo.
 
 ## Features
 
@@ -17,7 +17,7 @@ Try all on your data and choose the most suitable one.
 
 Here is voice recording with a lot of harmonic noise:
 
-<img src="https://github.com/lowfc/go-audio-denoise/assets/Noised.png">
+<img src="assets/Noised.png">
 
 <br>
 
@@ -26,24 +26,24 @@ Let's apply all the algorithms and see the result.
 <br>
 
 Spectral Subtract:
-<img src="https://github.com/lowfc/go-audio-denoise/assets/SpectralSubtract.png">
+<img src="assets/SpectralSubtract.png">
 
 Noise Gate:
-<img src="https://github.com/lowfc/go-audio-denoise/assets/NoiseGate.png">
+<img src="assets/NoiseGate.png">
 
 Adaptive:
-<img src="https://github.com/lowfc/go-audio-denoise/assets/Adaptive.png">
+<img src="assets/Adaptive.png">
 
 ## Installation
 
 ```bash
-go get https://github.com/lowfc/go-audio-denoise
+go get github.com/lowfc/go-audio-denoise
 ```
 
 ## Usage
 
 ```go
-import "github.com/yourusername/go-audio-denoise"
+import "github.com/lowfc/go-audio-denoise"
 
 // Example usage coming soon
 ```

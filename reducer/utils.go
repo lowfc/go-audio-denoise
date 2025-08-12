@@ -216,3 +216,19 @@ func adaptiveSubtraction(x1 [][]float64, x2 []float64, lowFreqFactor, highFreqFa
 	}
 	return result, nil
 }
+
+func NormalizeIntoFloat(signal []int) []float64 {
+	result := make([]float64, len(signal))
+	for i, v := range signal {
+		result[i] = float64(v) / math.MaxInt16
+	}
+	return result
+}
+
+func DenormalizeIntoInt(signal []float64) []int {
+	result := make([]int, len(signal))
+	for i, v := range signal {
+		result[i] = int(v * math.MaxInt16)
+	}
+	return result
+}
